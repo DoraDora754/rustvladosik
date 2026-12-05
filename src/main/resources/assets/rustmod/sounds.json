@@ -1,0 +1,133 @@
+{
+  "ak47_shot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:ak47_shot1",
+        "stream": false
+      },
+      {
+        "name": "rustmod:ak47_shot2",
+        "stream": false
+      },
+      {
+        "name": "rustmod:ak47_shot3",
+        "stream": false
+      }
+    ]
+  },
+  "ak47_reload": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:ak47_reload",
+        "stream": false
+      }
+    ]
+  },
+  "thompson_shot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:thompson_shot1",
+        "stream": false
+      },
+      {
+        "name": "rustmod:thompson_shot2",
+        "stream": false
+      },
+      {
+        "name": "rustmod:thompson_shot3",
+        "stream": false
+      }
+    ]
+  },
+  "thompson_reload": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:thompson_reload",
+        "stream": false
+      }
+    ]
+  },
+  "mp5_shot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:mp5_shot1",
+        "stream": false
+      },
+      {
+        "name": "rustmod:mp5_shot2",
+        "stream": false
+      },
+      {
+        "name": "rustmod:mp5_shot3",
+        "stream": false
+      }
+    ]
+  },
+  "mp5_reload": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:mp5_reload",
+        "stream": false
+      }
+    ]
+  },
+  "bolt_shot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:bolt_shot1",
+        "stream": false
+      },
+      {
+        "name": "rustmod:bolt_shot2",
+        "stream": false
+      },
+      {
+        "name": "rustmod:bolt_shot3",
+        "stream": false
+      }
+    ]
+  },
+  "bolt_reload": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:bolt_reload",
+        "stream": false
+      }
+    ]
+  },
+  "bolt_cycle": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:bolt_cycle",
+        "stream": false
+      }
+    ]
+  },
+  "dry_fire": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:dry_fire",
+        "stream": false
+      }
+    ]
+  },
+  "inspect": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rustmod:inspect",
+        "stream": false
+      }
+    ]
+  }
+}

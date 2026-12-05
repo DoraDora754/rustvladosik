@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "rustmod",
+    "name": "Rust Arsenal",
+    "description": "Survival-style firearms, armor, recoil, ADS, free look and weapon inspect",
+    "version": "1.0.0",
+    "mcversion": "1.12.2",
+    "authorList": [
+      "Secret"
+    ]
+  }
+]
